@@ -4,6 +4,8 @@
 
 # eoqual-viz
 
+📖 **Documentation en ligne : <https://eoqual.github.io/eoqual-viz/>** — documents techniques, notes de version et référence de l'API.
+
 Fonctions graphiques **génériques** (Plotly) communes aux modules EOQual :
 heatmap 2D interactive, comparaison de profils/coupes 1D avec repères
 verticaux. Extrait d'`eoqual-phaseretrieval` (où ces fonctions n'avaient
